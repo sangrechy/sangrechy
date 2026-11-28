@@ -12,7 +12,7 @@
 
 <br>
 
-<img align="right" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sangrechy&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=6" width="280" alt="Top Languages"/>
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangrechy&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=6" width="280" alt="Top Languages"/>
 
 ## 🧑‍💻 About Me
 
@@ -84,17 +84,17 @@ focus:
 
 <div align="center">
 
-<a href="https://github.com/sangrechy/project_netvision"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=sangrechy&repo=project_netvision&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="project_netvision"/></a>
+<a href="https://github.com/sangrechy/project_netvision"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sangrechy&repo=project_netvision&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="project_netvision"/></a>
 &nbsp;
-<a href="https://github.com/sangrechy/college_coe_project_vital_monitoring_system"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=sangrechy&repo=college_coe_project_vital_monitoring_system&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="college_coe_project_vital_monitoring_system"/></a>
+<a href="https://github.com/sangrechy/college_coe_project_vital_monitoring_system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sangrechy&repo=college_coe_project_vital_monitoring_system&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="college_coe_project_vital_monitoring_system"/></a>
 
 </div>
 
 <div align="center">
 
-<a href="https://github.com/sangrechy/college_project_charge_link"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=sangrechy&repo=college_project_charge_link&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="college_project_charge_link"/></a>
+<a href="https://github.com/sangrechy/college_project_charge_link"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sangrechy&repo=college_project_charge_link&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="college_project_charge_link"/></a>
 &nbsp;
-<a href="https://github.com/sangrechy/project_pet_link"><img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=sangrechy&repo=project_pet_link&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="project_pet_link"/></a>
+<a href="https://github.com/sangrechy/project_pet_link"><img src="https://github-readme-stats.vercel.app/api/pin/?username=sangrechy&repo=project_pet_link&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" width="49%" alt="project_pet_link"/></a>
 
 </div>
 
