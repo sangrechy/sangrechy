@@ -12,8 +12,6 @@
 
 <br>
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangrechy&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6C63FF&text_color=c9d1d9&langs_count=6" width="280" alt="Top Languages"/>
-
 ## 🧑‍💻 About Me
 
 ```yaml
@@ -26,8 +24,6 @@ focus:
   - Embedded Systems & IoT Hardware
   - Data Structures & Algorithms
 ```
-
-<br clear="right"/>
 
 ---
 
