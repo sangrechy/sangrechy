@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=sangrechy&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=sangrechy-profile&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
 <a href="https://github.com/sangrechy?tab=followers"><img src="https://img.shields.io/github/followers/sangrechy?style=for-the-badge&color=6C63FF&labelColor=1a1b27&logo=github" alt="Followers"/></a>
 
